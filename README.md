@@ -12,6 +12,7 @@ Explore the skies with real-world weather, live air traffic, and an immersive op
 
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/9akYzMRBc6)
 [![Rust](https://img.shields.io/badge/Rust-CE422B?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org/)
+[![YouTube](https://img.shields.io/badge/Youtube-FF0033?style=for-the-badge&logo=Youtube&logoColor=white)](https://www.youtube.com/@FableFlightTeam)
 <br>
 </div>
 <div align="center">
